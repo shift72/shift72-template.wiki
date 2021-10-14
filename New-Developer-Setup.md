@@ -1,0 +1,8 @@
+# Node Version Manager (NVM)
+Use NVM to install and switch between versions of [Node with the correct matching version of NPM](https://nodejs.org/en/download/releases/).
+
+[Install NVM](https://github.com/nvm-sh/nvm).
+
+Install latest Node with `nvm install node` or a specific version (e.g. `nvm install 6.14.4`). You can then list the versions installed with `nvm ls` and switch between them with `nvm use`.
+
+You can verify the version of Node with `node -v` and NPM with `npm -v`.
