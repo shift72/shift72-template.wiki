@@ -1,1 +1,4 @@
-Welcome to the shift72-template wiki!
+# Getting started
+- [New Developer Setup](New-Developer-Setup)
+
+
