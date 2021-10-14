@@ -14,7 +14,7 @@ You can verify the version of Node with `node -v` and NPM with `npm -v`.
 
 # IDE/Text editor
 
-We recommend VS Code.
+We recommend [VS Code](https://code.visualstudio.com/).
 
 ## Visual Studio Code (VS Code)
 
