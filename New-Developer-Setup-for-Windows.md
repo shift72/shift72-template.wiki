@@ -26,3 +26,13 @@ By default, WSL will append the Windows path environment variable to the Linux p
 You might run into issues if your path chooses the wrong program. For example if you only had NPM installed in Windows, running a program in Linux that depends on NPM would use the Windows installation that could error if it is incompatible.
 
 You can disable path appending (as well as a few other [WSL options](https://docs.microsoft.com/en-us/windows/wsl/manage#per-distribution-configuration-options-with-wslconf)) with a `wsl.conf` file.
+
+# Visual Studio Code (VS Code) in WSL
+
+[Tutorial](https://docs.microsoft.com/en-us/windows/wsl/tutorials/wsl-vscode). [Install](https://code.visualstudio.com/) - put on your PATH to be available to Linux.
+
+Once installed, you can start VS Code from the command line in Linux and optionally a path to open, e.g.:
+
+* `code` to start VS Code with no files (you’ll have to browse to open something).
+* `code .` for the current folder.
+* `code path/to/folder`
