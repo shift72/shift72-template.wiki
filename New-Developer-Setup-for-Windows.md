@@ -36,3 +36,13 @@ Once installed, you can start VS Code from the command line in Linux and optiona
 * `code` to start VS Code with no files (you’ll have to browse to open something).
 * `code .` for the current folder.
 * `code path/to/folder`
+
+## Extensions
+
+### Remote - WSL
+
+[Install](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-wsl). After installing the extension, the next start of VS Code will set up a "remote" WSL server and you'll see it connected in the bottom left corner.
+
+### Installing other extensions in WSL
+
+If you look at your other extensions you can see if they need to be installed in WSL as well.
