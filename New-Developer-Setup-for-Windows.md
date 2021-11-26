@@ -1,4 +1,4 @@
-This is an Windows-specific guide as a companion to the common [New Developer Setup](https://github.com/shift72/shift72-template/wiki/New-Developer-Setup).
+This is the Windows-specific guide as a companion to the common [New Developer Setup](https://github.com/shift72/shift72-template/wiki/New-Developer-Setup).
 
 # Windows Subsystem for Linux (WSL) and Ubuntu
 
