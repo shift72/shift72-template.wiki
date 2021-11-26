@@ -9,3 +9,9 @@ Note: the Microsoft Store has a number of Ubuntu options, e.g. `18.04`, `20.04`.
 * [About WSL](https://docs.microsoft.com/en-us/windows/wsl/about)
 * [WSL 1 vs WSL 2](https://docs.microsoft.com/en-us/windows/wsl/compare-versions)
 * [FAQ](https://docs.microsoft.com/en-us/windows/wsl/faq)
+
+## Stay clear of Windows drives
+
+Store your files in the Linux file system.
+
+If your terminal path starts with `/mnt` it's mounted a Windows drive (e.g. `/mnt/c` is your `C:` drive in Windows) and you should immediately change to your Linux home directory with `cd ~`.
