@@ -1,5 +1,7 @@
 This is the Windows-specific guide as a companion to the common [New Developer Setup](https://github.com/shift72/shift72-template/wiki/New-Developer-Setup).
 
+The common Shift72 development OS is Unix-based, so you'll need to get used to the Linux command line.
+
 # Windows Subsystem for Linux (WSL) and Ubuntu
 
 WSL allows you to run a Linux distro inside Windows. WSL itself is a supported feature of Windows provided by Microsoft, while individual Linux distros are provided by their own vendors. If you are new to Linux, we recommend Ubuntu.
