@@ -14,6 +14,8 @@ Note: the Microsoft Store has a number of Ubuntu options, e.g. `18.04`, `20.04`.
 
 Store your files in the Linux file system.
 
+If your terminal path starts with `/mnt` it's mounted a Windows drive (e.g. `/mnt/c` is your `C:` drive in Windows) and you should immediately change to your Linux home directory with `cd ~`.
+
 ## Path
 
 By default, WSL will append the Windows path environment variable to the Linux path environment variable (with the paths being Linuxified). Compare each OS variable:
@@ -23,6 +25,4 @@ By default, WSL will append the Windows path environment variable to the Linux p
 
 You might run into issues if your path chooses the wrong program. For example if you only had NPM installed in Windows, running a program in Linux that depends on NPM would use the Windows installation that could error if it is incompatible.
 
-You can disable path appending (as well as a few other [WSL options](https://docs.microsoft.com/en-us/windows/wsl/manage#per-distribution-configuration-options-with-wslconf)) with a wsl.conf file.
-
-If your terminal path starts with `/mnt` it's mounted a Windows drive (e.g. `/mnt/c` is your `C:` drive in Windows) and you should immediately change to your Linux home directory with `cd ~`.
+You can disable path appending (as well as a few other [WSL options](https://docs.microsoft.com/en-us/windows/wsl/manage#per-distribution-configuration-options-with-wslconf)) with a `wsl.conf` file.
