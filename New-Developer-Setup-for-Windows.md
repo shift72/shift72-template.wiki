@@ -46,3 +46,11 @@ Once installed, you can start VS Code from the command line in Linux and optiona
 ### Installing other extensions in WSL
 
 If you look at your other extensions you can see if they need to be installed in WSL as well.
+
+# xdg-open
+
+Verify that you have `xdg-open` installed (used to open your browser). If not, when running a site with `npm start` you will hit `"xdg-open": executable file not found in $PATH`.
+
+Install with `sudo apt install xdg-utils` and then `npm start` will be able to open your default Windows browser.
+
+
