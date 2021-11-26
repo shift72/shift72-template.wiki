@@ -3,7 +3,7 @@
 The common Shift72 development OS is Unix-based, meaning:
 
 - If you are using Linux or macOS, you should be ready to go.
-- If you are using Windows, you'll need to install some extras to get started. Please review the Windows specific guide.
+- If you are using Windows, you'll need to install some extras to get started. Please review [the Windows specific guide](https://github.com/shift72/shift72-template/wiki/New-Developer-Setup-for-Windows).
 
 # Node and NPM
 
