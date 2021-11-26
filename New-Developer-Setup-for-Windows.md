@@ -2,6 +2,8 @@ This is the Windows-specific guide as a companion to the common [New Developer S
 
 # Windows Subsystem for Linux (WSL) and Ubuntu
 
+WSL allows you to run a Linux distro inside Windows. WSL itself is a supported feature of Windows provided by Microsoft, while individual Linux distros are provided by their own vendors. If you are new to Linux, we recommend Ubuntu.
+
 [Follow the docs to enable WSL 2 and install Ubuntu](https://docs.microsoft.com/en-us/windows/wsl/install-win10).
 
 Note: the Microsoft Store has a number of Ubuntu options, e.g. `18.04`, `20.04`. Choose the one without the version number as it will be the latest version.
