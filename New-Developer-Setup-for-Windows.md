@@ -1,6 +1,6 @@
 This is the Windows-specific guide as a companion to the common [New Developer Setup](https://github.com/shift72/shift72-template/wiki/New-Developer-Setup).
 
-The common Shift72 development OS is Unix-based, so you'll need to get used to the Linux command line.
+The common Shift72 development OS is Unix-based, so you'll need to install some extras to get started.
 
 # Windows Subsystem for Linux (WSL) and Ubuntu
 
