@@ -16,7 +16,7 @@ Note: the Microsoft Store has a number of Ubuntu versions, e.g. `18.04`, `20.04`
 
 ## xdg-open
 
-Verify that you have `xdg-open` installed (used to open your browser). If not, when running a site with `npm start` you will hit `"xdg-open": executable file not found in $PATH`.
+`xdg-open` is used to open your browser when starting the site. Verify that it is installed in Ubuntu by trying to run `xdg-open` from the command line. If not, when running a site with `npm start` you will hit `"xdg-open": executable file not found in $PATH`.
 
 Install with `sudo apt install xdg-utils` and then `npm start` will be able to open your default Windows browser.
 
