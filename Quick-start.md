@@ -3,7 +3,7 @@
 1. `npm i` to install dependencies.
 1. `npm start`
 
-Your site will open in a new browser tab and be hot-reloaded as files are changed. You can stop the server with `Ctrl-C`.
+Your site will open in a new browser tab and hot-reload as files are changed. You can stop the server with `Ctrl-C`.
 
 # Deploy to production
 
