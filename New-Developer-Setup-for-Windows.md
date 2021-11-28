@@ -14,7 +14,13 @@ Note: the Microsoft Store has a number of Ubuntu versions, e.g. `18.04`, `20.04`
 * [WSL 1 vs WSL 2](https://docs.microsoft.com/en-us/windows/wsl/compare-versions)
 * [FAQ](https://docs.microsoft.com/en-us/windows/wsl/faq)
 
-## Things to watch out for
+## xdg-open
+
+Verify that you have `xdg-open` installed (used to open your browser). If not, when running a site with `npm start` you will hit `"xdg-open": executable file not found in $PATH`.
+
+Install with `sudo apt install xdg-utils` and then `npm start` will be able to open your default Windows browser.
+
+## Tips
 
 ### Get used to the Linux command line
 
@@ -56,11 +62,3 @@ Once installed, you can start VS Code from the command line in Linux and optiona
 ### Installing other extensions in WSL
 
 If you look at your other extensions you can see if they need to be installed in WSL as well.
-
-# xdg-open
-
-Verify that you have `xdg-open` installed (used to open your browser). If not, when running a site with `npm start` you will hit `"xdg-open": executable file not found in $PATH`.
-
-Install with `sudo apt install xdg-utils` and then `npm start` will be able to open your default Windows browser.
-
-
