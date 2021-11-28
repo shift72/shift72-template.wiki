@@ -1,0 +1,10 @@
+# Concepts
+
+[Kibble](https://github.com/shift72/kibble/) is our static site generator: it combines a set of templates with your data to produce the HTML pages for your site.
+
+Kibble uses the [Jet Template Engine for Go](https://github.com/CloudyKit/jet) and will process any file ending in `.jet`. If you have used other templating systems (e.g. Mustache, Handlebars, etc.), the syntax should be familiar:
+
+```html
+<!-- Assuming you have access to a film object. -->
+<h1>{{film.Title}}</h1>
+```
