@@ -16,6 +16,10 @@ Note: the Microsoft Store has a number of Ubuntu options, e.g. `18.04`, `20.04`.
 
 ## Things to watch out for
 
+### Get used to the Linux command line
+
+There is only the command line, so you'll have to learn the Linux equivalent of Windows commands (e.g. `ls` instead of `dir`) and the Linux specific commands.
+
 ### Stay clear of Windows drives
 
 Store your files in the Linux file system.
