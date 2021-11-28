@@ -8,7 +8,7 @@ WSL allows you to run a Linux distro inside Windows. WSL itself is a supported f
 
 [Follow the docs to enable WSL 2 and install Ubuntu](https://docs.microsoft.com/en-us/windows/wsl/install-win10).
 
-Note: the Microsoft Store has a number of Ubuntu options, e.g. `18.04`, `20.04`. Choose the one without the version number as it will be the latest version.
+Note: the Microsoft Store has a number of Ubuntu versions, e.g. `18.04`, `20.04`. Choose the one without the version number as it will be the latest version.
 
 * [About WSL](https://docs.microsoft.com/en-us/windows/wsl/about)
 * [WSL 1 vs WSL 2](https://docs.microsoft.com/en-us/windows/wsl/compare-versions)
