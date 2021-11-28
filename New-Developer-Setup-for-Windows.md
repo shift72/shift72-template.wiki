@@ -14,13 +14,15 @@ Note: the Microsoft Store has a number of Ubuntu options, e.g. `18.04`, `20.04`.
 * [WSL 1 vs WSL 2](https://docs.microsoft.com/en-us/windows/wsl/compare-versions)
 * [FAQ](https://docs.microsoft.com/en-us/windows/wsl/faq)
 
-## Stay clear of Windows drives
+## Things to watch out for
+
+### Stay clear of Windows drives
 
 Store your files in the Linux file system.
 
 If your terminal path starts with `/mnt` it's mounted a Windows drive (e.g. `/mnt/c` is your `C:` drive in Windows) and you should immediately change to your Linux home directory with `cd ~`.
 
-## Path
+### Path environment variable
 
 By default, WSL will append the Windows path environment variable to the Linux path environment variable (with the paths being Linuxified). Compare each OS variable:
 
