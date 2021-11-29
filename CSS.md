@@ -17,6 +17,8 @@ These 4 core color variables are typically set first, with others modified as ne
 * `$body-bg`
 * `$body-color`
 
-## Local styles
+## Overriding
 
 Add any further styles to `local/site/styles/local.scss`.
+
+**Warning:** [Forward compatibility](Forward-compatibility)
