@@ -15,5 +15,5 @@ Kibble uses the [Jet Template Engine for Go](https://github.com/CloudyKit/jet) a
 
 Typical approach is to find the base template in `node_modules/@shift72/core-template/site` and copy it to a similar folder structure in `local`. You can then make modifications that will override the base template.
 
-**Warning:** You should approach overriding templates as a last resort as it will make future upgrades of core-template more difficult or impossible.
+**Warning:** [Forward compatibility](Forward-compatibility)
 
