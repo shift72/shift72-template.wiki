@@ -10,6 +10,13 @@ We use [Sass](https://sass-lang.com/) for CSS pre-processing. The various base f
 
 There are [a number of variables available](https://github.com/shift72/core-template/blob/develop/site/styles/_variables.scss) to control simple styling tasks. Add a variable to your `local/site/styles/_variables.scss` to modify it.
 
+These 4 core color variables are typically set first, with others modified as needed:
+
+* `$primary`
+* `$secondary`
+* `$body-bg`
+* `$body-color`
+
 ## Local styles
 
 Add any further styles to `local/site/styles/local.scss`.
