@@ -5,3 +5,12 @@ We use [Sass](https://sass-lang.com/) for CSS pre-processing. The various base f
 ```html
 <link rel="stylesheet" href="/styles/main.css">
 ```
+
+## Variables
+
+There are [a number of variables available](https://github.com/shift72/core-template/blob/develop/site/styles/_variables.scss) to control simple styling tasks. Add a variable to your `local/site/styles/_variables.scss` to modify it.
+
+
+
+
+## local.css
