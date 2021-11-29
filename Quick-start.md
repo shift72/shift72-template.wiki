@@ -9,7 +9,7 @@ Your site will open in a new browser tab and hot-reload as files are changed. Yo
 
 - [HTML](HTML)
 - [CSS](CSS)
-- Images - `local/site/static/images`
+- [Images](Images)
 - JS - `local/site/static/js/local.js`
 
 # Deploy to production
