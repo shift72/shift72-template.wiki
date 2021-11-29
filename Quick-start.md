@@ -8,7 +8,7 @@ Your site will open in a new browser tab and hot-reload as files are changed. Yo
 # Make changes
 
 - [HTML](HTML)
-- CSS - `local/site/styles`
+- [CSS](CSS)
 - Images - `local/site/static/images`
 - JS - `local/site/static/js/local.js`
 
