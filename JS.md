@@ -8,7 +8,7 @@ You can add custom JavaScript to `local/site/static/js/local.js` to be included 
 
 ## Know when the platform is ready
 
-```html
+```js
 document.addEventListener('s72loaded', e => {
   console.log('s72loaded', e);
 });
