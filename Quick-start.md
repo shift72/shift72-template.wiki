@@ -1,11 +1,11 @@
 # Run locally
 
 1. `npm i` to install dependencies.
-1. `npm start`
-
-Your site will open in a new browser tab and hot-reload as files are changed. You can stop the server with `Ctrl-C`.
+1. `npm start` - your site will open in a new browser tab.
 
 # Make changes
+
+Your site will hot-reload as files are changed.
 
 - [HTML](HTML)
 - [CSS](CSS)
