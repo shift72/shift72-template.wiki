@@ -10,6 +10,6 @@ You can add custom JavaScript to `local/site/static/js/local.js` to be included 
 
 ```js
 document.addEventListener('s72loaded', e => {
-  console.log('s72loaded', e);
+  // Do something.
 });
 ```
