@@ -49,3 +49,5 @@ $footer-brand-min-width-md: 160px;
 $footer-brand-min-width-lg: 160px;
 $footer-brand-min-width-xl: 160px;
 ```
+
+Make sure it doesnt overlap the search bar. Once you have a width you can set the `padding-y` to make sure the logo is visible.
