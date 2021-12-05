@@ -32,3 +32,20 @@ For example, let's say you want to change the `$primary` color. Open `local/site
 ```scss
 $primary: #98a4ae;
 ```
+
+## Change the logo size
+
+Modify these variables to suit, taking note of the different breakpoints.
+
+```scss
+$navbar-brand-padding-y: 20px;
+$navbar-brand-min-width: 130px;
+$navbar-brand-min-width-md: 290px;
+$navbar-brand-min-width-lg: 290px;
+$navbar-brand-min-width-xl: 290px;
+
+$footer-brand-min-width: 160px;
+$footer-brand-min-width-md: 160px;
+$footer-brand-min-width-lg: 160px;
+$footer-brand-min-width-xl: 160px;
+``
