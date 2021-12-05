@@ -44,3 +44,13 @@ If you have custom fields enabled and have added data to them, you can access th
 <!-- The second argument is the default value to return if the custom field is missing. -->
 <p>Stars: {{film.CustomFields.GetString("film_rating", "Unrated - be the first!")}}</p>
 ```
+
+## Conditionally display an element
+
+For example, show 
+
+```html
+{{if len(film.Trailers) > 0}}
+  <blink>Check out the trailer: {{film.Trailers[0].URL}}</blink>
+{{end}}
+```
