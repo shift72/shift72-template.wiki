@@ -48,4 +48,4 @@ $footer-brand-min-width: 160px;
 $footer-brand-min-width-md: 160px;
 $footer-brand-min-width-lg: 160px;
 $footer-brand-min-width-xl: 160px;
-``
+```
