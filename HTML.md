@@ -31,7 +31,7 @@ The available objects (and their properties) will vary from template to template
 
 ```html
 <h1>{{film.Title}}</h1>
-<p>{{film|json}}</p>
+<code>{{film|json}}</code>
 ```
 
 [The models that Kibble uses](https://github.com/shift72/kibble/tree/master/kibble/models) are mapped from the equivalent [APIs](https://apidocs.shift72.com/). In the above example, [this is the model for films](https://github.com/shift72/kibble/blob/master/kibble/models/film.go).
