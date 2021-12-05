@@ -57,6 +57,7 @@ Make sure it doesnt overlap the search bar. Once you have a width you can set th
 Links (anchor tags) are used in a variety of situations and it would be quite easy to casually override them all leading to poor results. For this example, let's say we want to make links on content pages more noticeable. Open `local/site/styles/local.scss` and add:
 
 ```scss
+// Be sure to scope your changes.
 .content-page-content p {
   a {
     font-size: larger;
