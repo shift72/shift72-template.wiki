@@ -22,3 +22,13 @@ These 4 core color variables are typically set first, with others modified as ne
 Add any further styles to `local/site/styles/local.scss`.
 
 **Warning:** [Forward compatibility](Forward-compatibility)
+
+# How Tos
+
+## Change a color
+
+For example, let's say you want to change the `$primary` color. Open `local/site/styles/_variables.scss` and see if the variable is already defined. If so, you can modify it, otherwise add it:
+
+```scss
+$primary: #98a4ae;
+```
