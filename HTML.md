@@ -17,3 +17,13 @@ Typical approach is to find the base template in `node_modules/@shift72/core-tem
 
 **Warning:** [Forward compatibility](Forward-compatibility)
 
+# How Tos
+
+## Use a custom field
+
+If you have custom fields enabled and have added data to them, you can access them like this:
+
+```html
+<!-- The second argument is the default value to return if the custom field is missing. -->
+<p>Stars: {{film.CustomFields.GetString("film_rating", "Unrated - be the first!")}}</p>
+```
