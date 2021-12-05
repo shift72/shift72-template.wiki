@@ -47,7 +47,7 @@ If you have custom fields enabled and have added data to them, you can access th
 
 ## Conditionally display an element
 
-For example, show 
+For example, when a film has a trailer:
 
 ```html
 {{if len(film.Trailers) > 0}}
