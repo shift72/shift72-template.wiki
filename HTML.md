@@ -50,9 +50,17 @@ If you have custom fields enabled and have added data to them, you can access th
 For example, when a film has a trailer:
 
 ```html
+<!-- Checking a collection length -->
 {{if len(film.Trailers) > 0}}
   <blink>Check out the trailer: {{film.Trailers[0].URL}}</blink>
 {{end}}
+```
+
+Strings can be checked on length or characters, so these are equivalent:
+
+```html
+{{if len(film.CustomFields.GetString("custom_field", "")) > 0}} ... {{end}}
+{{if film.CustomFields.GetString("custom_field", "") == ""}} ... {{end}}
 ```
 
 ## Adding a custom page
