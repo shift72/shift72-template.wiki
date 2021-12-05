@@ -19,6 +19,23 @@ Typical approach is to find the base template in `node_modules/@shift72/core-tem
 
 # How Tos
 
+## Understand the available properties for a template
+
+The available objects (and their properties) will vary from template to template. For example, if you saw a template using a `film` object:
+
+```html
+<h1>{{film.Title}}</h1>
+```
+
+... you can dump the object in the page as JSON to see what else it has:
+
+```html
+<h1>{{film.Title}}</h1>
+<p>{{film|json}}</p>
+```
+
+[The models that Kibble uses](https://github.com/shift72/kibble/tree/master/kibble/models) are mapped from the equivalent [APIs](https://apidocs.shift72.com/). In the above example, [this is the model for films](https://github.com/shift72/kibble/blob/master/kibble/models/film.go).
+
 ## Use a custom field
 
 If you have custom fields enabled and have added data to them, you can access them like this:
