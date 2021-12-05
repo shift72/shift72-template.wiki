@@ -54,3 +54,19 @@ For example, when a film has a trailer:
   <blink>Check out the trailer: {{film.Trailers[0].URL}}</blink>
 {{end}}
 ```
+
+## Adding a custom page
+
+For example, if you want to showcase your sponsors at `/sponsors.html`, add a new template at `local/site/sponsors.html.jet`:
+
+```html
+<!-- Extend the application template to reuse the look and feel. -->
+{{extends "templates/application.jet"}}
+<!-- Insert your custom HTML in the application template body block. -->
+{{block body()}}
+  <!-- Include any CSS classes you need to style it. -->
+  <main id="main" class="page">
+    <!-- Sponsors HTML. -->
+  </main>
+{{end}}
+```
