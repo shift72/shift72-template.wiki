@@ -29,23 +29,21 @@ document.addEventListener('s72loaded', e => {
 
 Available events:
 
+- `before-play-start`
 - `cookie-consent-set`
 - `pricing-currency-default`
-- `wishlist-item-added`
-- `wishlist-item-removed`
 - `shopping-process-errored`
 - `shopping-process-started`
 - `shopping-session-canceled`
 - `shopping-session-completed`
 - `shopping-session-created`
+- `trailer-play-started`
 - `user-library-refreshed`
 - `user-signed-in`
 - `user-signed-out`
 - `user-signed-up`
-- `http-${error.status}`
-- `${verb]-limit-exceeded`
-- `trailer-play-started`
-- `before-play-start`
+- `wishlist-item-added`
+- `wishlist-item-removed`
 
 ## Modify dynamic DOM elements
 
