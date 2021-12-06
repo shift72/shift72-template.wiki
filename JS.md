@@ -42,6 +42,10 @@ Available events:
 - `user-signed-in`
 - `user-signed-out`
 - `user-signed-up`
+- `http-${error.status}`
+- `${verb]-limit-exceeded`
+- `trailer-play-started`
+- `before-play-start`
 
 ## Modify dynamic DOM elements
 
