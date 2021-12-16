@@ -78,3 +78,22 @@ For example, if you want to showcase your sponsors at `/sponsors.html`, add a ne
   </main>
 {{end}}
 ```
+
+## Include a custom font
+
+Find the base template that specifies the HTML for fonts: `node_modules/@shift72/core-template/site/templates/application/head/font.jet`
+
+```html
+{{block font()}}
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+{{end}}
+```
+
+Copy the file to `local/site/templates/application/head/font.jet` and replace with your fonts, e.g.:
+
+```html
+{{block font()}}
+    <link rel="stylesheet" href="https://use.typekit.net/your-typekit-id.css">
+{{end}}
+```
