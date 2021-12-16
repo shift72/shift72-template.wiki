@@ -97,3 +97,5 @@ Copy the file to `local/site/templates/application/head/font.jet` and replace wi
     <link rel="stylesheet" href="https://use.typekit.net/your-typekit-id.css">
 {{end}}
 ```
+
+The font will be included in the `application.jet` and be available for you to use in your CSS as you normally would.
