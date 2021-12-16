@@ -15,7 +15,7 @@ Your site will hot-reload as files are changed.
 # Deploy to production
 
 1. Bump the `version` in `local/kibble.json` - you can not deploy the same or earlier versions of your site.
-1. `npm run publish`
+1. `npm run deploy`
 1. Enter your admin credentials when prompted.
 
 # How it works
