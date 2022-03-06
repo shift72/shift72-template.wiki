@@ -8,14 +8,14 @@ We use [Sass](https://sass-lang.com/) for CSS pre-processing. The various base f
 
 ## Variables
 
-There are [a number of variables available](https://github.com/shift72/core-template/blob/develop/site/styles/_variables.scss) to control simple styling tasks. Add a variable to your `local/site/styles/_variables.scss` to modify it.
+There are [a number of variables available](https://github.com/shift72/core-template/blob/develop/site/styles/_variables.scss) to control simple styling tasks. Currently there is a mixture of CSS variables and Sass variables.  To modify CSS variables, add a `:root` pseudo-class to `local/site/styles/_variables.css` and add your variables inside.  For Sass variables, add a variable to your `local/site/styles/_variables.scss` to modify it.
 
-These 4 core color variables are typically set first, with others modified as needed:
+These 4 core color CSS variables are typically set first in `local/site/styles/_variables.css`, with others modified as needed:
 
-* `$primary`
-* `$secondary`
-* `$body-bg`
-* `$body-color`
+* `--primary-rgb`
+* `--secondary-rgb`
+* `--body-bg-rgb`
+* `--body-color-rgb`
 
 ## Overriding
 
@@ -27,10 +27,12 @@ Add any further styles to `local/site/styles/local.scss`.
 
 ## Change a color
 
-For example, let's say you want to change the `$primary` color. Open `local/site/styles/_variables.scss` and see if the variable is already defined. If so, you can modify it, otherwise add it:
+For example, let's say you want to change the `--primary-rgb` color. Open `local/site/styles/_variables.css` and see if the variable is already defined. If so, you can modify it, otherwise add it:
 
-```scss
-$primary: #98a4ae;
+```css
+:root {
+  --primary-rgb: 53, 160, 168;
+}
 ```
 
 ## Change the logo size
