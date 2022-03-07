@@ -1,6 +1,6 @@
 # Concepts
 
-We use [Sass](https://sass-lang.com/) for CSS pre-processing. The various base files from `node_modules/@shift72/core-template/site/styles` are merged  with any local files in `local/site/styles` to create the final CSS in `output/site/static/styles/main.css`. This is added to the site as a typical stylesheet:
+[Sass](https://sass-lang.com/) is used for CSS pre-processing, however we use CSS variables for easier self-service styling. The various base files from `node_modules/@shift72/core-template/site/styles` are merged  with any local files in `local/site/styles` to create the final CSS in `output/site/static/styles/main.css`. This is added to the site as a typical stylesheet:
 
 ```html
 <link rel="stylesheet" href="/styles/main.css">
@@ -39,17 +39,17 @@ For example, let's say you want to change the `--primary-rgb` color. Open `local
 
 Modify these variables to suit, taking note of the different breakpoints.
 
-```scss
-$navbar-brand-padding-y: 20px;
-$navbar-brand-min-width: 130px;
-$navbar-brand-min-width-md: 290px;
-$navbar-brand-min-width-lg: 290px;
-$navbar-brand-min-width-xl: 290px;
+```css
+--navbar-brand-padding-y: 20px;
+--navbar-brand-min-width: 130px;
+--navbar-brand-min-width-md: 290px;
+--navbar-brand-min-width-lg: 290px;
+--navbar-brand-min-width-xl: 290px;
 
-$footer-brand-min-width: 160px;
-$footer-brand-min-width-md: 160px;
-$footer-brand-min-width-lg: 160px;
-$footer-brand-min-width-xl: 160px;
+--footer-brand-min-width: 160px;
+--footer-brand-min-width-md: 160px;
+--footer-brand-min-width-lg: 160px;
+--footer-brand-min-width-xl: 160px;
 ```
 
 Make sure it doesnt overlap the search bar. Once you have a width you can set the `padding-y` to make sure the logo is visible.
